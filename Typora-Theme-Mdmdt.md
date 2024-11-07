@@ -2,7 +2,7 @@
 ![mdmdt](https://github.com/cayxc/Mdmdt/blob/main/img/mdmdt-cover.png)
 # About Mdmdt theme
 
-#### [中文文档](https://github.com/cayxc/Mdmdt/wiki/Mdmdt%E4%B8%BB%E9%A2%98)
+#### [中文文档](https://github.com/cayxc/Mdmdt/wiki/Typora%E4%B8%BB%E9%A2%98Mdmdt)
 
 **Mdmdt** is an abbreviation for Markdown Minimalism Document Theme, meaning: Markdown Minimalism Document Theme.
 
