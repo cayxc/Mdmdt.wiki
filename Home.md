@@ -1,4 +1,5 @@
-![mdmdt-theme](./img/mdmdt-cover.png)
+
+![mdmdt](https://github.com/cayxc/Mdmdt/blob/main/img/mdmdt-cover.png)
 # About Mdmdt theme
 
 #### [中文文档](./readme.zh.md)
