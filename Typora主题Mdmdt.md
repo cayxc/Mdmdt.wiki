@@ -1,7 +1,7 @@
 ![mdmdt](https://github.com/cayxc/Mdmdt/blob/main/img/mdmdt-cover.png)
 # 关于Mdmdt主题
 
-#### [English Document](./readme.md)
+#### [English Document](https://github.com/cayxc/Mdmdt/wiki/Typora-Theme-Mdmdt)
 
 **Mdmdt** 是 markdown minimalism document theme 的缩写，意为：**Markdown极简文档主题**。
 
