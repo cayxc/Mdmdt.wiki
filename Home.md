@@ -2,7 +2,7 @@
 ![mdmdt](https://github.com/cayxc/Mdmdt/blob/main/img/mdmdt-cover.png)
 # About Mdmdt theme
 
-#### [中文文档](./readme.zh.md)
+#### [中文文档](https://github.com/cayxc/Mdmdt/blob/main/readme.zh.md)
 
 **Mdmdt** is an abbreviation for Markdown Minimalism Document Theme, meaning: Markdown Minimalism Document Theme.
 
@@ -96,9 +96,9 @@ Please refer to the plugin homepage for specific details of **mdtht.js** plugin.
 
 ---
 
-<img src="[](https://github.com/cayxc/Mdmdt/blob/main/img)/mdmdt-2.png" alt="mdmdt-2" style="zoom:50%;" />**Export mdtht.js as an HTML rendering (Dark theme)**
+<img src="[](https://github.com/cayxc/Mdmdt/blob/main/img/mdmdt-2.png)" alt="mdmdt-2" style="zoom:50%;" />**Export mdtht.js as an HTML rendering (Dark theme)**
 
 ---
 
-<img src="[](https://github.com/cayxc/Mdmdt/blob/main/img)/mdmdt-5.png" alt="mdmdt-5" style="zoom:50%;" />
+<img src="[](https://github.com/cayxc/Mdmdt/blob/main/img/mdmdt-5.png)" alt="mdmdt-5" style="zoom:50%;" />
 
