@@ -25,28 +25,28 @@ Compared to the default theme style, the following aspects have been mainly modi
 
 #### Light theme
 
-![mdmdt-light](./img/mdmdt-light.png)
+![mdmdt-light](https://github.com/cayxc/Mdmdt/blob/main/img/mdmdt-light.png)
 #### Dark theme
 
-![mdmdt-dark](./img/mdmdt-dark.png)
+![mdmdt-dark](https://github.com/cayxc/Mdmdt/blob/main/img/mdmdt-dark.png)
 
 ---
 
 #### Source code mode
 
-![mdmdt-source-light](./img/mdmdt-source-light.png)
+![mdmdt-source-light](https://github.com/cayxc/Mdmdt/blob/main/img/mdmdt-source-light.png)
 
-![mdmdt-source-dark](./img/mdmdt-source-dark.png)
+![mdmdt-source-dark](https://github.com/cayxc/Mdmdt/blob/main/img/mdmdt-source-dark.png)
 
 #### Other styles
 
-![mdmdt-list](./img/mdmdt-list.png)
-![mdmdt-mermaid](./img/mdmdt-mermaid.png)
-![mdmdt-ui-1](./img/mdmdt-ui-1.png)
-![mdmdt-ui-2](./img/mdmdt-ui-2.png)
-![mdmdt-ui-3](./img/mdmdt-ui-3.jpg)
-![mdmdt-ui-4](./img/mdmdt-ui-4.png)
-![mdmdt-ui-5](./img/mdmdt-ui-5.png)
+![mdmdt-list](https://github.com/cayxc/Mdmdt/blob/main/img/mdmdt-list.png)
+![mdmdt-mermaid](https://github.com/cayxc/Mdmdt/blob/main/img/mdmdt-mermaid.png)
+![mdmdt-ui-1](https://github.com/cayxc/Mdmdt/blob/main/img/mdmdt-ui-1.png)
+![mdmdt-ui-2](https://github.com/cayxc/Mdmdt/blob/main/img/mdmdt-ui-2.png)
+![mdmdt-ui-3](https://github.com/cayxc/Mdmdt/blob/main/img/mdmdt-ui-3.jpg)
+![mdmdt-ui-4](https://github.com/cayxc/Mdmdt/blob/main/img/mdmdt-ui-4.png)
+![mdmdt-ui-5](https://github.com/cayxc/Mdmdt/blob/main/img/mdmdt-ui-5.png)
 
 # How to use it
 
@@ -96,12 +96,9 @@ Please refer to the plugin homepage for specific details of **mdtht.js** plugin.
 
 ---
 
-<img src="./img/mdmdt-2.png" alt="mdmdt-2" style="zoom:50%;" />**Export mdtht.js as an HTML rendering (Dark theme)**
+<img src="[](https://github.com/cayxc/Mdmdt/blob/main/img)/mdmdt-2.png" alt="mdmdt-2" style="zoom:50%;" />**Export mdtht.js as an HTML rendering (Dark theme)**
 
 ---
 
-<img src="./img/mdmdt-5.png" alt="mdmdt-5" style="zoom:50%;" />
+<img src="[](https://github.com/cayxc/Mdmdt/blob/main/img)/mdmdt-5.png" alt="mdmdt-5" style="zoom:50%;" />
 
----
-
-🐳 If you like the style of this document, please provide a star 😄， If there are any issues during use, please submit them in a timely manner and I will handle them as soon as I see them.
